@@ -1,0 +1,71 @@
+/**********Background-Frontpage**********/
+@media (min-width: 800px) {
+  .grid_forside {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.forside-text {
+  display: grid;
+  grid-template-rows: 10% 10% 20%;
+}
+
+/***********ABOUT***********/
+
+.ABOUTbox {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/**********How to***********/
+
+.how-to-box1 {
+  display: flex;
+}
+
+.how-to-box2 {
+  display: flex;
+}
+
+.how-to-box3 {
+  display: flex;
+}
+
+/**********Menu**********/
+
+.logo {
+  width: 130px;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+/**********Top3**********/
+
+.grid_top3 {
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-columns: 1fr;
+  display: grid;
+}
+
+.grid_top3_1 {
+  grid-template-columns: 1fr 1fr;
+  display: grid;
+}
+
+.grid_top3_2 {
+  grid-template-columns: 1fr 1fr;
+  display: grid;
+}
+
+.grid_top3_3 {
+  grid-template-columns: 1fr 1fr;
+  display: grid;
+}
+
+/**********Explore**********/
+
+.Grid-explore1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}

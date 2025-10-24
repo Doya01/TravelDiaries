@@ -1,0 +1,230 @@
+@font-face {
+  font-family: colonna;
+  src: url(../fonte/colonna.woff);
+}
+
+body {
+  background-color: #743005;
+}
+
+.Linebreak {
+  border-top: 1px solid gold;
+  width: 100%;
+  margin-bottom: 10%;
+  margin-top: 10%;
+}
+
+.EmailFooter img {
+  width: 50%;
+  height: auto;
+  place-self: center;
+  margin-left: 23%;
+}
+
+/**********Forside-start**********/
+
+.Forside-overskrift {
+  font-family: colonna;
+  font-size: 50px;
+  background: -webkit-radial-gradient(#ffd230, #5c4c10);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  place-self: center;
+  margin-top: 40%;
+}
+
+.Forside-underskrift {
+  font-family: colonna;
+  font-size: 40px;
+  background: -webkit-radial-gradient(#ffd230, #5c4c10);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  place-self: center;
+  margin-top: 36%;
+}
+
+.trainwindow img {
+  width: 80%;
+  height: auto;
+  margin-top: 7%;
+  margin-bottom: 10%;
+  margin-left: 15%;
+}
+
+/*********About-CTA**********/
+
+.grid_forside a img {
+  width: 40%;
+  height: auto;
+  margin-top: 25%;
+  margin-bottom: 10%;
+  margin-left: 28%;
+}
+
+/**********ABOUT**********/
+.ABOUTbox {
+  border: 1px solid #a15728; /* En tynd ramme */
+  padding: 10px; /* Luft inde i boksen */
+  margin-bottom: 10px; /* Luft under boksen */
+  background-color: #a15728; /* Lys grå baggrundsfarve */
+  width: 60%;
+  height: auto;
+  border-radius: 19px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.ABOUToverskrift {
+  font-family: colonna;
+  background: -webkit-radial-gradient(#ffd230, #5c4c10);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  place-self: center;
+  font-size: 40px;
+}
+
+.ABOUTtext {
+  color: white;
+  line-height: 3;
+  width: 70%;
+  margin: auto;
+  font-family: "Noto Serif", serif;
+}
+
+/**********How to**********/
+
+.how-to-overskrift {
+  font-family: colonna;
+  font-size: 60px;
+  background: -webkit-radial-gradient(#ffd230, #5c4c10);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-left: 43%;
+  margin-bottom: 2%;
+  text-decoration: underline solid #987d1c;
+}
+
+.minibox1 {
+  border: 1px solid #743005; /* En tynd ramme */
+  padding: 10px; /* Luft inde i boksen */
+  margin-bottom: 10px; /* Luft under boksen */
+  background-color: #743005; /* Lys grå baggrundsfarve */
+  width: 10%;
+  height: auto;
+  border-radius: 19px;
+}
+
+.minibox2 {
+  border: 1px solid #743005; /* En tynd ramme */
+  padding: 10px; /* Luft inde i boksen */
+  margin-bottom: 10px; /* Luft under boksen */
+  background-color: #743005; /* Lys grå baggrundsfarve */
+  width: 10%;
+  height: auto;
+  border-radius: 19px;
+}
+
+.minibox3 {
+  border: 1px solid #743005; /* En tynd ramme */
+  padding: 10px; /* Luft inde i boksen */
+  margin-bottom: 10px; /* Luft under boksen */
+  background-color: #743005; /* Lys grå baggrundsfarve */
+  width: 10%;
+  height: auto;
+  border-radius: 19px;
+}
+
+.step1 {
+  font-family: "Noto Serif", serif;
+  background: -webkit-radial-gradient(#ffd230, #5c4c10);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 50px;
+  margin: auto;
+}
+
+.step2 {
+  font-family: "Noto Serif", serif;
+  background: -webkit-radial-gradient(#ffd230, #5c4c10);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 50px;
+  margin: auto;
+}
+
+.step3 {
+  font-family: "Noto Serif", serif;
+  background: -webkit-radial-gradient(#ffd230, #5c4c10);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 50px;
+  margin: auto;
+}
+
+.step1-text {
+  color: black;
+  line-height: 3;
+  margin: auto;
+  font-family: "Noto Serif", serif;
+  font-size: 20px;
+}
+
+.step2-text {
+  color: black;
+  line-height: 3;
+  margin: auto;
+  font-family: "Noto Serif", serif;
+  font-size: 20px;
+}
+
+.step3-text {
+  color: black;
+  line-height: 3;
+  margin: auto;
+  font-family: "Noto Serif", serif;
+  font-size: 20px;
+}
+
+.how-to-box1 {
+  border: 1px solid white; /* En tynd ramme */
+  padding: 10px; /* Luft inde i boksen */
+  margin-bottom: 10px; /* Luft under boksen */
+  background-color: white; /* Lys grå baggrundsfarve */
+  width: 70%;
+  height: 20%;
+  border-radius: 0px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.how-to-box2 {
+  border: 1px solid white; /* En tynd ramme */
+  padding: 10px; /* Luft inde i boksen */
+  margin-bottom: 10px; /* Luft under boksen */
+  background-color: white; /* Lys grå baggrundsfarve */
+  width: 70%;
+  height: auto;
+  border-radius: 0px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.how-to-box3 {
+  border: 1px solid white; /* En tynd ramme */
+  padding: 10px; /* Luft inde i boksen */
+  margin-bottom: 10px; /* Luft under boksen */
+  background-color: white; /* Lys grå baggrundsfarve */
+  width: 70%;
+  height: auto;
+  border-radius: 0px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.Submit-HowTo img {
+  width: 15%;
+  height: auto;
+  margin-left: 43%;
+  margin-top: 2%;
+  margin-bottom: 2%;
+}

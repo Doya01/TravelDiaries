@@ -1,0 +1,111 @@
+body {
+  background-color: #571d0f;
+}
+
+.Linebreak {
+  border-top: 1px solid gold;
+  width: 100%;
+  margin-bottom: 10%;
+  margin-top: 10%;
+}
+
+.Søgeikon img {
+  width: 500px;
+  margin-top: 20%;
+  margin-left: 15%;
+}
+
+.Submit-Explore img {
+  width: 200px;
+  margin-top: 20%;
+  margin-left: 30%;
+}
+
+.EmailFooter img {
+  width: 50%;
+  height: auto;
+  place-self: center;
+  margin-left: 23%;
+}
+
+/**********Tickets**********/
+
+.Ticket1 {
+  border: 1px solid #edd794; /* En tynd ramme */
+  padding: 10px; /* Luft inde i boksen */
+  margin-bottom: 10px; /* Luft under boksen */
+  background-color: #edd794; /* Lys grå baggrundsfarve */
+  width: 60%;
+  height: 200px;
+  border-radius: 0%;
+  margin-left: 20%;
+  margin-top: 10%;
+}
+
+.Ticket1-text {
+  color: black;
+  line-height: 3;
+  margin: auto;
+  font-family: "Noto Serif", serif;
+  font-size: 20px;
+}
+
+.Ticket2 {
+  border: 1px solid #edd794; /* En tynd ramme */
+  padding: 10px; /* Luft inde i boksen */
+  margin-bottom: 10px; /* Luft under boksen */
+  background-color: #edd794; /* Lys grå baggrundsfarve */
+  width: 60%;
+  height: 200px;
+  border-radius: 0%;
+  margin-left: 20%;
+  margin-top: 10%;
+}
+
+.Ticket2-text {
+  color: black;
+  line-height: 3;
+  margin: auto;
+  font-family: "Noto Serif", serif;
+  font-size: 20px;
+}
+
+.Ticket3 {
+  border: 1px solid #edd794; /* En tynd ramme */
+  padding: 10px; /* Luft inde i boksen */
+  margin-bottom: 10px; /* Luft under boksen */
+  background-color: #edd794; /* Lys grå baggrundsfarve */
+  width: 60%;
+  height: 200px;
+  border-radius: 0%;
+  margin-left: 20%;
+  margin-top: 10%;
+}
+
+.Ticket3-text {
+  color: black;
+  line-height: 3;
+  margin: auto;
+  font-family: "Noto Serif", serif;
+  font-size: 20px;
+}
+
+.Ticket4 {
+  border: 1px solid #edd794; /* En tynd ramme */
+  padding: 10px; /* Luft inde i boksen */
+  margin-bottom: 10px; /* Luft under boksen */
+  background-color: #edd794; /* Lys grå baggrundsfarve */
+  width: 60%;
+  height: 200px;
+  border-radius: 0%;
+  margin-left: 20%;
+  margin-top: 10%;
+}
+
+.Ticket4-text {
+  color: black;
+  line-height: 3;
+  margin: auto;
+  font-family: "Noto Serif", serif;
+  font-size: 20px;
+}
